@@ -13,18 +13,6 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/" />
 </url>
 <url>
-<loc>https://samaryounis.github.io/en/projects/member-management/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/member-management/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/member-management/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/projects/member-management/" />
-</url>
-<url>
-<loc>https://samaryounis.github.io/ar/projects/member-management/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/member-management/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/member-management/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/projects/member-management/" />
-</url>
-<url>
 <loc>https://samaryounis.github.io/en/projects/studypilot/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/studypilot/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/studypilot/" />
@@ -35,5 +23,17 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/studypilot/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/studypilot/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/projects/studypilot/" />
+</url>
+<url>
+<loc>https://samaryounis.github.io/en/projects/member-management/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/member-management/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/member-management/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/projects/member-management/" />
+</url>
+<url>
+<loc>https://samaryounis.github.io/ar/projects/member-management/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://samaryounis.github.io/en/projects/member-management/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://samaryounis.github.io/ar/projects/member-management/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://samaryounis.github.io/en/projects/member-management/" />
 </url>
 </urlset>
